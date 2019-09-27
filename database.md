@@ -33,20 +33,7 @@
 | updated_at  | DATETIME     | YES  | -   | NULL    | -     | |
 | deleted_at | DATETIME     | YES  | -   | NULL    | -     | |
 
-## user_applications
-
-| field       | type         | null | key | default | extra | comment |
-| ----------  | ------------ | ---- | --- | ------- | ----- | ------- |
-| id          | INT(11)      | NO   | PRI | -       | -     | |
-| user_id     | INT(11)      | NO   | MUL | 0       | -     | |
-| post        | INT(11)      | NO   | -   | 0       | -     | |
-| mention     | INT(11)      | NO   | -   | 0       | -     | |
-| star        | INT(11)      | NO   | -   | 0       | -     | |
-| created_at  | DATETIME     | YES  | -   | NULL    | -     | |
-| updated_at  | DATETIME     | YES  | -   | NULL    | -     | |
-| deleted_at | DATETIME     | YES  | -   | NULL    | -     | |
-
-## teams
+## teams(Phase2以降)
 
 | Field      | Type         | Null | Key | Default | Extra | Comment |
 | ---------- | ------------ | ---- | --- | ------- | ----- | ------- |
@@ -56,7 +43,7 @@
 | updated_at | DATETIME     | YES  | -   | NULL    | -     | |
 | deleted_at | DATETIME     | YES  | -   | NULL    | -     | |
 
-## team_users
+## team_users(Phase2以降)
 
 | Field      | Type         | Null | Key | Default | Extra | Comment |
 | ---------- | ------------ | ---- | --- | ------- | ----- | ------- |
@@ -68,7 +55,27 @@
 | updated_at | DATETIME     | YES  | -   | NULL    | -     | |
 | deleted_at | DATETIME     | YES  | -   | NULL    | -     | |
 
-## team_applications 
+## pages
 
+| Field      | Type         | Null | Key | Default | Extra | Comment |
+| ---------- | ------------ | ---- | --- | ------- | ----- | ------- |
+| id         | INT(11)      | NO   | PRI | -       | -     | |
+| title      | VARCHAR(255) | NO   | -   | NULL    | -     | -       |
+| body       | MIDIUMEXT    | YES  | -   | NULL    | -     | -       |
+| user_id    | INT(11)      | NO   | MUL | -       | -     | |
+| status     | TINYINT(1)   | NO   | MUL | -       | -     | |
+| created_at | DATETIME     | YES  | -   | NULL    | -     | |
+| updated_at | DATETIME     | YES  | -   | NULL    | -     | |
+| deleted_at | DATETIME     | YES  | -   | NULL    | -     | |
 
-## pages1
+## templates
+
+| Field      | Type         | Null | Key | Default | Extra | Comment |
+| ---------- | ------------ | ---- | --- | ------- | ----- | ------- |
+| id         | INT(11)      | NO   | PRI | -       | -     | |
+| title      | VARCHAR(128) | NO   | -   | -       | -     | |
+| body       | MEDIUMTEXT   | NO   | -   | -       | -     | |
+| created_at | DATETIME     | YES  | -   | NULL    | -     | |
+| updated_at | DATETIME     | YES  | -   | NULL    | -     | |
+| deleted_at | DATETIME     | YES  | -   | NULL    | -     | |
+
