@@ -20,7 +20,7 @@
 | updated_at        | DATETIME     | YES  | -   | NULL    | -     | -       |
 | deleted_at | DATETIME     | YES  | -   | NULL    | -     | |
 
-## user_nortifications
+## user_nortifications(Phase2以降)
 
 | field       | type         | null | key | default | extra | comment |
 | ----------  | ------------ | ---- | --- | ------- | ----- | ------- |
