@@ -1,4 +1,4 @@
 Welcome to the note wiki!
 
 # Develop Documents
-* tables
+* [database](https://github.com/laratrek/note/wiki/database)
