@@ -13,7 +13,6 @@
 | email             | VARCHAR(255) | NO   | MUL | NULL    | -     | -       |
 | email_verified_at | TIMESTAMP    | YES  | -   | NULL    | -     | -       |
 | password          | VARCHAR(255) | NO   | -   | NULL    | -     | -       |
-| thumbnail         | VARCHAR(255) | NO   | -   | NULL    | -     | -       |
 | remember_token    | VARCHAR(100) | YES  | -   | NULL    | -     | -       |
 | permission        | TINYINT(1)   | NO   | -   | NULL    | -     | -       |
 | created_at        | DATETIME     | YES  | -   | NULL    | -     | -       |
