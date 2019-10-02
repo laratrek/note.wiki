@@ -62,7 +62,7 @@
 | title      | VARCHAR(255) | NO   | -   | NULL    | -     | -       |
 | body       | MIDIUMEXT    | YES  | -   | NULL    | -     | -       |
 | user_id    | INT(11)      | NO   | MUL | -       | -     | |
-| status     | TINYINT(1)   | NO   | MUL | -       | -     | |
+| is_draft   | BOOLEAN      | NO   | MUL | -       | -     | |
 | created_at | DATETIME     | YES  | -   | NULL    | -     | |
 | updated_at | DATETIME     | YES  | -   | NULL    | -     | |
 | deleted_at | DATETIME     | YES  | -   | NULL    | -     | |
